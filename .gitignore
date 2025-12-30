@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+
+# Credentials
+kaggle.json
+
+# Data and Logs
+logs/
+data/
+*.log
+
+# Large Files / Models
+models/*.h5
+models/*.gguf
+models/*.pkl
+models/*.bin
+models/*.pt
+models/*.pth
+*.zip
+*.tar.gz
+
+# IDE
+.vscode/
+.idea/

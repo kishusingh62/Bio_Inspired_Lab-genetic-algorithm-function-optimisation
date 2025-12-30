@@ -1,0 +1,13 @@
+{
+  "genes": {
+    "max_words": 6703,
+    "max_len": 290,
+    "embedding_dim": 64,
+    "lstm_units": 64,
+    "dropout": 0.47,
+    "batch_size": 64,
+    "learning_rate": 0.00365
+  },
+  "fitness": 0.8087499737739563,
+  "timestamp": "2025-12-30T02:59:42.451101"
+}
