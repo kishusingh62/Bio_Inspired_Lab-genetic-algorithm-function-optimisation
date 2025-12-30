@@ -1,0 +1,8 @@
+# Core ML
+tensorflow>=2.0.0
+numpy
+pandas
+scikit-learn
+
+# Data Acquisition
+kaggle
